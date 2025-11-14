@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Axis Auto Login",
+  "version": "1.1",
+  "description": "Auto-fill login form on grosir.axis.co.id with floating settings bubble.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "content_scripts": [
+    {
+      "matches": ["https://www.grosir.axis.co.id/login*"],
+      "js": ["content.js"],
+      "css": ["popup.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+/* Balon mengambang */
+#axis-bubble {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 50px;
+  height: 50px;
+  background-color: #6a1b9a;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 24px;
+  z-index: 9999;
+}
+#axis-bubble:hover {
+  background-color: #8e24aa;
+}
+
+/* Popup pengaturan */
+#axis-popup {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  width: 280px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.25);
+  padding: 15px;
+  z-index: 10000;
+  display: none;
+}
+#axis-popup h3 {
+  margin-top: 0;
+  font-size: 16px;
+  color: #333;
+}
+#axis-popup label {
+  font-size: 13px;
+  color: #444;
+}
+#axis-popup input {
+  width: 100%;
+  padding: 6px;
+  margin: 4px 0 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+#axis-popup button {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  background: #6a1b9a;
+  color: white;
+  cursor: pointer;
+}
+#axis-popup button:hover {
+  background: #8e24aa;
+}
